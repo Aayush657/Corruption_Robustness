@@ -1,0 +1,17 @@
+model,family,acc_pct,rel_drop_pct
+resnet50,noise,31.63,57.59
+resnet50,blur,38.76,48.02
+resnet50,photometric,53.88,27.75
+resnet50,compression,54.12,27.42
+vit_b_16,noise,60.8,23.88
+vit_b_16,blur,54.6,31.64
+vit_b_16,photometric,68.21,14.6
+vit_b_16,compression,65.89,17.5
+swin_t,noise,51.94,32.6
+swin_t,blur,47.26,38.68
+swin_t,photometric,66.83,13.29
+swin_t,compression,54.92,28.74
+convnext_tiny,noise,47.45,39.94
+convnext_tiny,blur,49.16,37.77
+convnext_tiny,photometric,68.88,12.81
+convnext_tiny,compression,63.44,19.69

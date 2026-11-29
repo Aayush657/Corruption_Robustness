@@ -1,0 +1,74 @@
+# The single configuration file for P50 (D1 §17: "One YAML configuration file lists the
+# subset file, conditions, models and settings").
+# Paths are relative to the repository root unless absolute.
+# On Colab, set the environment variable P50_DATA_ROOT to a Google Drive folder; it overrides
+# paths.data_root so the same scripts run locally and on Colab.
+
+paths:
+  data_root: data/large                       # big files, never committed (image tars)
+  val_labels_csv: data/subset/val_labels.csv  # 50,000 rows: filename,wnid (made by `prepare_dataset labels`)
+  subset_csv: data/subset/subset_10k.csv      # the fixed subset (committed)
+  extraction_log: data/subset/extraction_log.csv.gz
+  predictions_dir: predictions
+  results_dir: results
+
+# Clean images and labels: ImageNet-1K validation set from Hugging Face (route chosen 2026-11-16).
+# Gated: each user accepts the ImageNet terms on the dataset page and uses their own read token.
+imagenet_val:
+  hf_repo: ILSVRC/imagenet-1k
+  hf_revision: 49e2ee26f3810fb5a7536bbf732a7b07389a47b5  # commit seen 2026-11-16; pins the exact files
+  hf_files: data/validation-*.parquet                    # 14 files, 6.69 GB, 50,000 images
+
+subset:
+  seed: 0                # fixed before any evaluation (D1 §6)
+  images_per_class: 10
+  num_classes: 1000
+
+imagenet_c:
+  zenodo_record: 2235448  # licence CC-BY-4.0 (Zenodo metadata, checked 2026-11-16)
+  archives:               # md5 checksums published by Zenodo for record 2235448
+    blur.tar:    {md5: 2d8e81fdd8e07fef67b9334fa635e45c, corruptions: [defocus_blur, motion_blur]}       # 7.11 GB
+    digital.tar: {md5: 89157860d7b10d5797849337ca2e5c03, corruptions: [contrast, jpeg_compression]}   # 7.76 GB
+    weather.tar: {md5: 33ffea4db4d93fe4a428c40a6ce0c25d, corruptions: [brightness]}                   # 12.80 GB
+    noise.tar:   {md5: e80562d7f6c3f8834afb1ecf27252745, corruptions: [gaussian_noise]}               # 22.57 GB
+
+# The six corruptions (D1 Table 1) and our family for each.
+corruptions:
+  gaussian_noise: noise
+  defocus_blur: blur
+  motion_blur: blur
+  brightness: photometric
+  contrast: photometric
+  jpeg_compression: compression
+severities: [1, 2, 3, 4, 5]
+
+# Severity-averaged AlexNet top-1 error on the full ImageNet-C, used only for the secondary
+# CE metric. Source: ALEXNET_ERR in google-research/augmix imagenet.py (Hendrycks et al., AugMix,
+# ICLR 2020), whose comment says the values were taken from github.com/hendrycks/robustness.
+# They are not in the current robustness repository itself (checked 2026-11-16).
+alexnet_err:
+  gaussian_noise: 0.886428
+  defocus_blur: 0.819880
+  motion_blur: 0.785948
+  brightness: 0.564592
+  contrast: 0.853204
+  jpeg_compression: 0.606500
+
+# torchvision constructor name -> weights enum, expected checkpoint file (D1 Table 2) and the
+# published full-validation top-1 accuracy with the model's own preprocessing.
+models:
+  resnet50:      {weights: ResNet50_Weights.IMAGENET1K_V1,      file: resnet50-0676ba61.pth,      published_top1: 76.13}
+  vit_b_16:      {weights: ViT_B_16_Weights.IMAGENET1K_V1,      file: vit_b_16-c867db91.pth,      published_top1: 81.07}
+  swin_t:        {weights: Swin_T_Weights.IMAGENET1K_V1,        file: swin_t-704ceda3.pth,        published_top1: 81.47}
+  convnext_tiny: {weights: ConvNeXt_Tiny_Weights.IMAGENET1K_V1, file: convnext_tiny-983f1562.pth, published_top1: 82.52}
+
+inference:
+  batch_size: 128
+  precision: fp16         # frozen after the pilot (2026-11-19): every model agreed >= 99.9% (rule A10; results/pilot_report.json)
+  fp16_min_agreement: 0.999
+  pilot_images: 1000      # first subset image of every class
+
+analysis:
+  bootstrap_samples: 2000
+  bootstrap_seed: 1
+  alpha: 0.05

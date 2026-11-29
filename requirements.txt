@@ -1,0 +1,14 @@
+# Versions used for local development and tests (CPU, Python 3.11, 2026-11-16).
+# On Colab, keep Colab's preinstalled CUDA builds of torch/torchvision (do not reinstall them);
+# the exact versions used for the full run are recorded in documentation/reproducibility.md
+# and pinned here after that run.
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.4.6
+pandas==3.1.1
+pillow==13.0.0
+matplotlib==3.11.2
+pyyaml==6.0.3
+tqdm==4.70.1
+pyarrow==26.0.1        # reads the Hugging Face parquet files (data preparation only)
+pytest==9.2.0

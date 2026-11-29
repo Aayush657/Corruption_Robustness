@@ -1,0 +1,5 @@
+model,published_pct,official_transform_subset_pct,matched_clean_pct,official_minus_matched_pts,within_1.5_of_published
+resnet50,76.13,76.53,74.57,1.96,True
+vit_b_16,81.07,81.04,79.87,1.17,True
+swin_t,81.47,81.69,77.07,4.62,True
+convnext_tiny,82.52,82.49,79.0,3.49,True

@@ -1,0 +1,63 @@
+{
+  "n_images": 10000,
+  "bootstrap_samples": 2000,
+  "H1": {
+    "verdict": "contradicted",
+    "clean_ties": [],
+    "n_tests": 36,
+    "significant_reversals": [
+      [
+        "vit_b_16",
+        "swin_t",
+        "contrast"
+      ],
+      [
+        "vit_b_16",
+        "convnext_tiny",
+        "contrast"
+      ],
+      [
+        "convnext_tiny",
+        "swin_t",
+        "gaussian_noise"
+      ]
+    ]
+  },
+  "H2": {
+    "N_low": 2.0,
+    "N_high": 4.5,
+    "N_high_minus_N_low": 2.5,
+    "ci": [
+      2.0,
+      3.5
+    ],
+    "verdict": "supported"
+  },
+  "H3": {
+    "verdict": "contradicted",
+    "top_model": "vit_b_16",
+    "significant": [
+      [
+        "swin_t",
+        "contrast"
+      ],
+      [
+        "convnext_tiny",
+        "contrast"
+      ]
+    ]
+  },
+  "sanity_shuffled_label_accuracy": {
+    "convnext_tiny": 0.0014,
+    "resnet50": 0.0014,
+    "swin_t": 0.0009,
+    "vit_b_16": 0.0009
+  },
+  "sanity_non_monotone_severity": [],
+  "sanity_official_within_1.5": {
+    "resnet50": true,
+    "vit_b_16": true,
+    "swin_t": true,
+    "convnext_tiny": true
+  }
+}

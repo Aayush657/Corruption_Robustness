@@ -1,0 +1,7 @@
+corruption,tau_severity_avg,tau_s1,tau_s2,tau_s3,tau_s4,tau_s5
+gaussian_noise,0.667,0.667,0.667,0.667,0.667,0.667
+defocus_blur,1.0,1.0,1.0,1.0,1.0,1.0
+motion_blur,1.0,1.0,1.0,1.0,0.667,0.667
+brightness,1.0,1.0,1.0,1.0,1.0,1.0
+contrast,0.333,1.0,1.0,1.0,0.333,0.0
+jpeg_compression,1.0,0.667,0.667,0.667,1.0,1.0

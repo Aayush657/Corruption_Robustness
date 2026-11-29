@@ -1,0 +1,36 @@
+{
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "models": {
+    "resnet50": {
+      "fp32_images_per_s": 317.1,
+      "matched_clean_acc_fp32": 0.761,
+      "official_transform_acc": 0.78,
+      "fp16_images_per_s": 736.5,
+      "fp16_fp32_agreement": 0.999
+    },
+    "vit_b_16": {
+      "fp32_images_per_s": 93.0,
+      "matched_clean_acc_fp32": 0.811,
+      "official_transform_acc": 0.823,
+      "fp16_images_per_s": 322.0,
+      "fp16_fp32_agreement": 1.0
+    },
+    "swin_t": {
+      "fp32_images_per_s": 213.1,
+      "matched_clean_acc_fp32": 0.787,
+      "official_transform_acc": 0.826,
+      "fp16_images_per_s": 442.5,
+      "fp16_fp32_agreement": 1.0
+    },
+    "convnext_tiny": {
+      "fp32_images_per_s": 235.1,
+      "matched_clean_acc_fp32": 0.789,
+      "official_transform_acc": 0.825,
+      "fp16_images_per_s": 273.1,
+      "fp16_fp32_agreement": 1.0
+    }
+  },
+  "recommended_precision": "fp16"
+}
