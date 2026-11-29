@@ -11,6 +11,8 @@ bootstrap samples (B, models, conditions).
 import numpy as np
 import pandas as pd
 
+from src.common import prediction_file
+
 
 def load_correctness(pred_dir, model_names, conditions, subset):
     """Read predictions/<corruption>_<severity>.csv -> bool array (models, conditions, images).
@@ -18,7 +20,7 @@ def load_correctness(pred_dir, model_names, conditions, subset):
     position = {f: i for i, f in enumerate(subset["filename"])}
     correct = np.zeros((len(model_names), len(conditions), len(subset)), dtype=bool)
     for k, (corruption, severity) in enumerate(conditions):
-        df = pd.read_csv(pred_dir / f"{corruption}_{severity}.csv")
+        df = pd.read_csv(prediction_file(pred_dir, f"{corruption}_{severity}.csv"))
         for m, model in enumerate(model_names):
             rows = df[df["model"] == model]
             # every subset image exactly once per model and condition (testing.md checks 6-7)

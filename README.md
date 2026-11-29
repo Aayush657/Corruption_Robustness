@@ -36,7 +36,8 @@ pip install -r requirements.txt
 bash run_all.sh
 ```
 `run_all.sh` needs no GPU, no images and no weights. It checks the 32 committed prediction files against
-`predictions/MANIFEST.sha256`, recomputes every table (`results/tables/`, `results/summary.json`) and figure
+`predictions/MANIFEST.sha256` (the repo stores them gzip-compressed as `*.csv.gz` to stay small; the check is on
+the decompressed bytes, which are exactly the CSVs written by `src/inference.py`), recomputes every table (`results/tables/`, `results/summary.json`) and figure
 (`results/graphs/`), prints the main table and the seeds, and writes the log `logs/reproduce_log.txt`.
 It takes about 5 s on a laptop CPU.
 

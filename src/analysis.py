@@ -15,7 +15,7 @@ import torchvision
 
 from src import metrics as mt
 from src.bootstrap import bootstrap_accuracy, bootstrap_counts, bootstrap_p_value, holm, percentile_ci
-from src.common import list_conditions, load_config, path
+from src.common import list_conditions, load_config, path, prediction_file
 
 
 def oriented_pairs(A0):
@@ -220,7 +220,7 @@ def run_analysis(cfg):
      .to_csv(out_dir / "classes_largest_drop.csv", index=False))
 
     # --- ablation 5 + sanity check 12: official transforms vs matched clean (reference only)
-    official_file = pred_dir / "official_transform_clean.csv"
+    official_file = prediction_file(pred_dir, "official_transform_clean.csv")
     preprocessing = None
     if official_file.exists():
         official = pd.read_csv(official_file).groupby("model")["correct"].mean()
@@ -233,7 +233,7 @@ def run_analysis(cfg):
         preprocessing.round(2).to_csv(out_dir / "preprocessing_check.csv", index=False)
 
     # --- sanity checks 11 and 13
-    clean_preds = pd.read_csv(pred_dir / "clean_0.csv")
+    clean_preds = pd.read_csv(prediction_file(pred_dir, "clean_0.csv"))
     rng = np.random.default_rng(0)
     shuffled = {m: float((d["pred_label"].to_numpy() == rng.permutation(d["true_label"].to_numpy())).mean())
                 for m, d in clean_preds.groupby("model")}

@@ -7,10 +7,11 @@ Steps: (1) check every prediction file against predictions/MANIFEST.sha256, (2) 
 (results/tables/*.csv, results/summary.json), (3) draw the figures (results/graphs/*.png),
 (4) print the main result table.
 """
+import gzip
 import hashlib
 
 from src.analysis import run_analysis
-from src.common import load_config, path
+from src.common import load_config, path, prediction_file
 from src.visualisation import make_figures
 
 
@@ -19,7 +20,9 @@ def check_manifest(pred_dir):
     lines = (pred_dir / "MANIFEST.sha256").read_text().split("\n")
     for line in filter(None, lines):
         digest, name = line.split("  ")
-        actual = hashlib.sha256((pred_dir / name).read_bytes()).hexdigest()
+        file = prediction_file(pred_dir, name)
+        data = gzip.decompress(file.read_bytes()) if file.suffix == ".gz" else file.read_bytes()
+        actual = hashlib.sha256(data).hexdigest()  # the gzip copy must hold exactly the original bytes
         assert actual == digest, f"{name}: checksum does not match the manifest"
     print(f"checksums OK for {len(list(filter(None, lines)))} prediction files")
 

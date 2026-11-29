@@ -31,5 +31,13 @@ def list_conditions(cfg):
     return conditions
 
 
+def prediction_file(pred_dir, name):
+    """predictions/<name>, or its gzip copy <name>.gz (the GitHub repo stores gzip copies to stay small).
+    pandas reads either; reproduce.py checks the decompressed bytes against MANIFEST.sha256."""
+    plain = Path(pred_dir) / name
+    gz = plain.with_name(plain.name + ".gz")
+    return gz if not plain.exists() and gz.exists() else plain
+
+
 def condition_name(corruption, severity):
     return f"{corruption}_{severity}"  # e.g. "clean_0", "motion_blur_3"
