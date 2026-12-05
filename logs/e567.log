@@ -1,0 +1,302 @@
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Tue Dec  1 08:46:43 PM UTC 2026
+31
+B_standard_s1: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+B_standard_s1: epoch 1/6 train_loss 1.0137 dev_loss 0.5491 dev_top1 0.8436 dev_top5 0.9700 (314.1s + 21.7s)
+B_standard_s1: epoch 2/6 train_loss 0.9495 dev_loss 0.5083 dev_top1 0.8498 dev_top5 0.9738 (312.1s + 21.0s)
+B_standard_s1: epoch 3/6 train_loss 0.8984 dev_loss 0.5099 dev_top1 0.8522 dev_top5 0.9728 (338.4s + 19.6s)
+B_standard_s1: epoch 4/6 train_loss 0.8553 dev_loss 0.4970 dev_top1 0.8562 dev_top5 0.9742 (343.3s + 20.6s)
+B_standard_s1: epoch 5/6 train_loss 0.8343 dev_loss 0.5008 dev_top1 0.8544 dev_top5 0.9748 (324.2s + 21.2s)
+B_standard_s1: epoch 6/6 train_loss 0.8183 dev_loss 0.4958 dev_top1 0.8554 dev_top5 0.9744 (333.4s + 19.9s)
+B_standard_s1: finished; final.pt sha256 50e12ea67d494353...
+B_standard_s1 clean_0: 26s accuracy 0.7510
+B_standard_s1 gaussian_noise_1: 24s accuracy 0.5097
+B_standard_s1 gaussian_noise_2: 24s accuracy 0.3653
+B_standard_s1 gaussian_noise_3: 26s accuracy 0.1593
+B_standard_s1 gaussian_noise_4: 26s accuracy 0.0286
+B_standard_s1 gaussian_noise_5: 26s accuracy 0.0030
+B_standard_s1 defocus_blur_1: 20s accuracy 0.6366
+B_standard_s1 defocus_blur_2: 20s accuracy 0.5552
+B_standard_s1 defocus_blur_3: 19s accuracy 0.4033
+B_standard_s1 defocus_blur_4: 19s accuracy 0.2788
+B_standard_s1 defocus_blur_5: 20s accuracy 0.1919
+B_standard_s1 motion_blur_1: 21s accuracy 0.6638
+B_standard_s1 motion_blur_2: 22s accuracy 0.5528
+B_standard_s1 motion_blur_3: 20s accuracy 0.3765
+B_standard_s1 motion_blur_4: 20s accuracy 0.2193
+B_standard_s1 motion_blur_5: 20s accuracy 0.1502
+B_standard_s1 brightness_1: 22s accuracy 0.7447
+B_standard_s1 brightness_2: 22s accuracy 0.7250
+B_standard_s1 brightness_3: 23s accuracy 0.6923
+B_standard_s1 brightness_4: 22s accuracy 0.6423
+B_standard_s1 brightness_5: 22s accuracy 0.5708
+B_standard_s1 contrast_1: 20s accuracy 0.6705
+B_standard_s1 contrast_2: 21s accuracy 0.6083
+B_standard_s1 contrast_3: 20s accuracy 0.4982
+B_standard_s1 contrast_4: 19s accuracy 0.2579
+B_standard_s1 contrast_5: 19s accuracy 0.0773
+B_standard_s1 jpeg_compression_1: 20s accuracy 0.6809
+B_standard_s1 jpeg_compression_2: 19s accuracy 0.6346
+B_standard_s1 jpeg_compression_3: 20s accuracy 0.5911
+B_standard_s1 jpeg_compression_4: 19s accuracy 0.4266
+B_standard_s1 jpeg_compression_5: 18s accuracy 0.2210
+Tue Dec  1 09:32:59 PM UTC 2026
+C_corruption_aware_s1: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+=== resume on a new T4 runtime ===
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Wed Dec  2 10:54:35 AM UTC 2026
+31
+B_standard_s1: already finished, not overwritten
+Wed Dec  2 10:55:47 AM UTC 2026
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+  0%|          | 0.00/97.8M [00:00<?, ?B/s] 20%|██        | 20.0M/97.8M [00:00<00:00, 209MB/s] 42%|████▏     | 41.5M/97.8M [00:00<00:00, 218MB/s] 65%|██████▌   | 63.6M/97.8M [00:00<00:00, 224MB/s] 87%|████████▋ | 85.2M/97.8M [00:00<00:00, 225MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 224MB/s]
+C_corruption_aware_s1: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+C_corruption_aware_s1: epoch 1/6 train_loss 1.7640 dev_loss 0.5436 dev_top1 0.8460 dev_top5 0.9716 (407.5s + 19.9s)
+C_corruption_aware_s1: epoch 2/6 train_loss 1.5717 dev_loss 0.5427 dev_top1 0.8446 dev_top5 0.9696 (405.9s + 18.2s)
+C_corruption_aware_s1: epoch 3/6 train_loss 1.4831 dev_loss 0.5355 dev_top1 0.8432 dev_top5 0.9698 (415.2s + 18.8s)
+C_corruption_aware_s1: epoch 4/6 train_loss 1.4110 dev_loss 0.5218 dev_top1 0.8506 dev_top5 0.9712 (409.8s + 18.7s)
+C_corruption_aware_s1: epoch 5/6 train_loss 1.3764 dev_loss 0.5186 dev_top1 0.8490 dev_top5 0.9710 (411.0s + 18.2s)
+C_corruption_aware_s1: epoch 6/6 train_loss 1.3368 dev_loss 0.5170 dev_top1 0.8534 dev_top5 0.9718 (410.2s + 18.2s)
+C_corruption_aware_s1: finished; final.pt sha256 f83050d3dd81938f...
+C_corruption_aware_s1 clean_0: 24s accuracy 0.7477
+C_corruption_aware_s1 gaussian_noise_1: 25s accuracy 0.6985
+C_corruption_aware_s1 gaussian_noise_2: 30s accuracy 0.6665
+C_corruption_aware_s1 gaussian_noise_3: 31s accuracy 0.6239
+C_corruption_aware_s1 gaussian_noise_4: 33s accuracy 0.5541
+C_corruption_aware_s1 gaussian_noise_5: 31s accuracy 0.4542
+C_corruption_aware_s1 defocus_blur_1: 18s accuracy 0.6791
+C_corruption_aware_s1 defocus_blur_2: 19s accuracy 0.6450
+C_corruption_aware_s1 defocus_blur_3: 18s accuracy 0.5794
+C_corruption_aware_s1 defocus_blur_4: 17s accuracy 0.5158
+C_corruption_aware_s1 defocus_blur_5: 18s accuracy 0.4342
+C_corruption_aware_s1 motion_blur_1: 19s accuracy 0.6767
+C_corruption_aware_s1 motion_blur_2: 17s accuracy 0.5944
+C_corruption_aware_s1 motion_blur_3: 18s accuracy 0.4387
+C_corruption_aware_s1 motion_blur_4: 18s accuracy 0.2661
+C_corruption_aware_s1 motion_blur_5: 17s accuracy 0.1799
+C_corruption_aware_s1 brightness_1: 19s accuracy 0.7378
+C_corruption_aware_s1 brightness_2: 20s accuracy 0.7182
+C_corruption_aware_s1 brightness_3: 19s accuracy 0.6883
+C_corruption_aware_s1 brightness_4: 20s accuracy 0.6307
+C_corruption_aware_s1 brightness_5: 19s accuracy 0.5597
+C_corruption_aware_s1 contrast_1: 18s accuracy 0.6520
+C_corruption_aware_s1 contrast_2: 19s accuracy 0.5840
+C_corruption_aware_s1 contrast_3: 18s accuracy 0.4648
+C_corruption_aware_s1 contrast_4: 17s accuracy 0.2123
+C_corruption_aware_s1 contrast_5: 17s accuracy 0.0625
+C_corruption_aware_s1 jpeg_compression_1: 18s accuracy 0.6921
+C_corruption_aware_s1 jpeg_compression_2: 17s accuracy 0.6570
+C_corruption_aware_s1 jpeg_compression_3: 17s accuracy 0.6259
+C_corruption_aware_s1 jpeg_compression_4: 17s accuracy 0.5035
+C_corruption_aware_s1 jpeg_compression_5: 18s accuracy 0.2982
+Wed Dec  2 11:50:59 AM UTC 2026
+B_standard_s2: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+=== resume on a new T4 runtime ===
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Thu Dec  3 11:22:37 AM UTC 2026
+31
+B_standard_s1: already finished, not overwritten
+Thu Dec  3 11:23:51 AM UTC 2026
+C_corruption_aware_s1: already finished, not overwritten
+Thu Dec  3 11:24:28 AM UTC 2026
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+  0%|          | 0.00/97.8M [00:00<?, ?B/s] 17%|█▋        | 16.5M/97.8M [00:00<00:00, 172MB/s] 35%|███▍      | 34.1M/97.8M [00:00<00:00, 179MB/s] 53%|█████▎    | 52.0M/97.8M [00:00<00:00, 183MB/s] 72%|███████▏  | 70.4M/97.8M [00:00<00:00, 186MB/s] 91%|█████████ | 88.5M/97.8M [00:00<00:00, 188MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 186MB/s]
+B_standard_s2: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+B_standard_s2: epoch 1/6 train_loss 1.0194 dev_loss 0.5172 dev_top1 0.8500 dev_top5 0.9716 (292.8s + 19.6s)
+B_standard_s2: epoch 2/6 train_loss 0.9625 dev_loss 0.5171 dev_top1 0.8498 dev_top5 0.9712 (280.7s + 19.3s)
+B_standard_s2: epoch 3/6 train_loss 0.8968 dev_loss 0.5005 dev_top1 0.8578 dev_top5 0.9726 (271.9s + 18.0s)
+B_standard_s2: epoch 4/6 train_loss 0.8543 dev_loss 0.4977 dev_top1 0.8572 dev_top5 0.9742 (286.9s + 18.6s)
+B_standard_s2: epoch 5/6 train_loss 0.8188 dev_loss 0.4960 dev_top1 0.8584 dev_top5 0.9716 (282.2s + 20.1s)
+B_standard_s2: epoch 6/6 train_loss 0.8207 dev_loss 0.4941 dev_top1 0.8588 dev_top5 0.9724 (280.9s + 18.8s)
+B_standard_s2: finished; final.pt sha256 3ebd3e2264542cc7...
+B_standard_s2 clean_0: 25s accuracy 0.7491
+B_standard_s2 gaussian_noise_1: 24s accuracy 0.5109
+B_standard_s2 gaussian_noise_2: 29s accuracy 0.3512
+B_standard_s2 gaussian_noise_3: 31s accuracy 0.1331
+B_standard_s2 gaussian_noise_4: 31s accuracy 0.0204
+B_standard_s2 gaussian_noise_5: 31s accuracy 0.0024
+B_standard_s2 defocus_blur_1: 18s accuracy 0.6375
+B_standard_s2 defocus_blur_2: 18s accuracy 0.5579
+B_standard_s2 defocus_blur_3: 17s accuracy 0.3993
+B_standard_s2 defocus_blur_4: 17s accuracy 0.2768
+B_standard_s2 defocus_blur_5: 17s accuracy 0.1899
+B_standard_s2 motion_blur_1: 18s accuracy 0.6671
+B_standard_s2 motion_blur_2: 17s accuracy 0.5522
+B_standard_s2 motion_blur_3: 17s accuracy 0.3778
+B_standard_s2 motion_blur_4: 18s accuracy 0.2177
+B_standard_s2 motion_blur_5: 18s accuracy 0.1491
+B_standard_s2 brightness_1: 18s accuracy 0.7427
+B_standard_s2 brightness_2: 19s accuracy 0.7231
+B_standard_s2 brightness_3: 19s accuracy 0.6923
+B_standard_s2 brightness_4: 18s accuracy 0.6422
+B_standard_s2 brightness_5: 19s accuracy 0.5741
+B_standard_s2 contrast_1: 18s accuracy 0.6653
+B_standard_s2 contrast_2: 17s accuracy 0.6089
+B_standard_s2 contrast_3: 17s accuracy 0.4987
+B_standard_s2 contrast_4: 17s accuracy 0.2531
+B_standard_s2 contrast_5: 18s accuracy 0.0764
+B_standard_s2 jpeg_compression_1: 18s accuracy 0.6811
+B_standard_s2 jpeg_compression_2: 18s accuracy 0.6333
+B_standard_s2 jpeg_compression_3: 19s accuracy 0.5876
+B_standard_s2 jpeg_compression_4: 18s accuracy 0.4289
+B_standard_s2 jpeg_compression_5: 17s accuracy 0.2198
+Thu Dec  3 12:06:53 PM UTC 2026
+C_corruption_aware_s2: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+C_corruption_aware_s2: epoch 1/6 train_loss 1.7646 dev_loss 0.5406 dev_top1 0.8486 dev_top5 0.9712 (398.7s + 19.2s)
+C_corruption_aware_s2: epoch 2/6 train_loss 1.5869 dev_loss 0.5404 dev_top1 0.8482 dev_top5 0.9688 (400.3s + 18.3s)
+C_corruption_aware_s2: epoch 3/6 train_loss 1.4724 dev_loss 0.5266 dev_top1 0.8508 dev_top5 0.9692 (408.1s + 19.0s)
+C_corruption_aware_s2: epoch 4/6 train_loss 1.4064 dev_loss 0.5243 dev_top1 0.8510 dev_top5 0.9724 (425.7s + 19.4s)
+C_corruption_aware_s2: epoch 5/6 train_loss 1.3523 dev_loss 0.5176 dev_top1 0.8552 dev_top5 0.9724 (407.2s + 18.3s)
+C_corruption_aware_s2: epoch 6/6 train_loss 1.3405 dev_loss 0.5165 dev_top1 0.8552 dev_top5 0.9716 (398.4s + 17.7s)
+C_corruption_aware_s2: finished; final.pt sha256 2093b641d93cef56...
+C_corruption_aware_s2 clean_0: 24s accuracy 0.7450
+C_corruption_aware_s2 gaussian_noise_1: 22s accuracy 0.6981
+C_corruption_aware_s2 gaussian_noise_2: 20s accuracy 0.6677
+C_corruption_aware_s2 gaussian_noise_3: 23s accuracy 0.6221
+C_corruption_aware_s2 gaussian_noise_4: 21s accuracy 0.5567
+C_corruption_aware_s2 gaussian_noise_5: 23s accuracy 0.4594
+C_corruption_aware_s2 defocus_blur_1: 18s accuracy 0.6783
+C_corruption_aware_s2 defocus_blur_2: 18s accuracy 0.6452
+C_corruption_aware_s2 defocus_blur_3: 17s accuracy 0.5770
+C_corruption_aware_s2 defocus_blur_4: 16s accuracy 0.5163
+C_corruption_aware_s2 defocus_blur_5: 17s accuracy 0.4319
+C_corruption_aware_s2 motion_blur_1: 20s accuracy 0.6792
+C_corruption_aware_s2 motion_blur_2: 18s accuracy 0.5968
+C_corruption_aware_s2 motion_blur_3: 18s accuracy 0.4433
+C_corruption_aware_s2 motion_blur_4: 18s accuracy 0.2696
+C_corruption_aware_s2 motion_blur_5: 18s accuracy 0.1811
+C_corruption_aware_s2 brightness_1: 19s accuracy 0.7402
+C_corruption_aware_s2 brightness_2: 20s accuracy 0.7204
+C_corruption_aware_s2 brightness_3: 19s accuracy 0.6894
+C_corruption_aware_s2 brightness_4: 18s accuracy 0.6375
+C_corruption_aware_s2 brightness_5: 20s accuracy 0.5683
+C_corruption_aware_s2 contrast_1: 18s accuracy 0.6526
+C_corruption_aware_s2 contrast_2: 17s accuracy 0.5888
+C_corruption_aware_s2 contrast_3: 17s accuracy 0.4655
+C_corruption_aware_s2 contrast_4: 18s accuracy 0.2125
+C_corruption_aware_s2 contrast_5: 16s accuracy 0.0599
+C_corruption_aware_s2 jpeg_compression_1: 17s accuracy 0.6895
+C_corruption_aware_s2 jpeg_compression_2: 17s accuracy 0.6537
+C_corruption_aware_s2 jpeg_compression_3: 18s accuracy 0.6251
+C_corruption_aware_s2 jpeg_compression_4: 18s accuracy 0.5063
+C_corruption_aware_s2 jpeg_compression_5: 17s accuracy 0.3110
+Thu Dec  3 12:59:55 PM UTC 2026
+E5_DONE
+{
+  "label": "confirmatory",
+  "seeds": {
+    "A_pretrained": 1,
+    "B_standard": 3,
+    "C_corruption_aware": 3
+  },
+  "E1_seen": {
+    "verdict": "supported",
+    "practically_meaningful": true,
+    "estimate_pts": 27.564,
+    "ci_pts": [
+      27.11752481758595,
+      27.996031120419502
+    ],
+    "p_holm": 0.0
+  },
+  "E2_clean": {
+    "verdict": "no meaningful clean cost",
+    "estimate_pts": -0.3066666666666662,
+    "ci_pts": [
+      -0.6734189391136168,
+      0.06333008408546448
+    ],
+    "p_holm": 0.119,
+    "margin_pts": 1.0
+  },
+  "E3_heldout_type": {
+    "verdict": "supported",
+    "practically_meaningful": true,
+    "estimate_pts": 4.048666666666673,
+    "ci_pts": [
+      3.7559653818607335,
+      4.3513523042202
+    ],
+    "p_holm": 0.0
+  },
+  "E4_heldout_family": {
+    "verdict": "supported",
+    "practically_meaningful": false,
+    "estimate_pts": 0.6922222222222274,
+    "ci_pts": [
+      0.5039434134960176,
+      0.8782261610031128
+    ],
+    "p_holm": 0.0
+  },
+  "E5_seen_slope": {
+    "verdict": "supported",
+    "estimate_pts": 6.434500000000002,
+    "ci_pts": [
+      6.193474975763821,
+      6.664870654814877
+    ],
+    "p_holm": 0.0
+  }
+}
+figures -> /content/drive/MyDrive/Corruption_Robustness_Extension/results/extension/training/graphs
+E7_BC_DONE
+D_augmix_s0: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+[W1203 13:02:36.075893952 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 39845888 bytes (free: 29163520, total: 15637086208).
+[W1203 13:02:36.079476409 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 39845888 bytes (free: 29163520, total: 15637086208).
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/drive/MyDrive/Corruption_Robustness_Extension/src/extension/train.py", line 246, in <module>
+    main()
+    ~~~~^^
+  File "/content/drive/MyDrive/Corruption_Robustness_Extension/src/extension/train.py", line 242, in main
+    run(base, ext, args.group, args.seed, args.lr)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/Corruption_Robustness_Extension/src/extension/train.py", line 206, in run
+    train_loss = train_one_epoch(model, loader, optimizer, scheduler, scaler, device, amp, jsd, steps)
+  File "/content/drive/MyDrive/Corruption_Robustness_Extension/src/extension/train.py", line 75, in train_one_epoch
+    logits = model(x)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/torchvision/models/resnet.py", line 285, in forward
+    return self._forward_impl(x)
+           ~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/dist-packages/torchvision/models/resnet.py", line 275, in _forward_impl
+    x = self.layer3(x)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/container.py", line 259, in forward
+    input = module(input)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/torchvision/models/resnet.py", line 150, in forward
+    out = self.conv2(out)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py", line 560, in _conv_forward
+    return F.conv2d(
+           ~~~~~~~~^
+        input, weight, bias, self.stride, self.padding, self.dilation, self.groups
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 38.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 27.81 MiB is free. Including non-PyTorch memory, this process has 14.53 GiB memory in use. Of the allocated memory 14.38 GiB is allocated by PyTorch, and 37.94 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

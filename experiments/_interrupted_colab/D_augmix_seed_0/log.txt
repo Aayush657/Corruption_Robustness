@@ -1,0 +1,2 @@
+D_augmix_s0: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+D_augmix_s0: epoch 1/6 train_loss 1.9506 dev_loss 0.5997 dev_top1 0.8338 dev_top5 0.9664 (1397.1s + 19.7s)

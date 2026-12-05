@@ -1,0 +1,9 @@
+C_corruption_aware_s1: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+C_corruption_aware_s1: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+C_corruption_aware_s1: epoch 1/6 train_loss 1.7640 dev_loss 0.5436 dev_top1 0.8460 dev_top5 0.9716 (407.5s + 19.9s)
+C_corruption_aware_s1: epoch 2/6 train_loss 1.5717 dev_loss 0.5427 dev_top1 0.8446 dev_top5 0.9696 (405.9s + 18.2s)
+C_corruption_aware_s1: epoch 3/6 train_loss 1.4831 dev_loss 0.5355 dev_top1 0.8432 dev_top5 0.9698 (415.2s + 18.8s)
+C_corruption_aware_s1: epoch 4/6 train_loss 1.4110 dev_loss 0.5218 dev_top1 0.8506 dev_top5 0.9712 (409.8s + 18.7s)
+C_corruption_aware_s1: epoch 5/6 train_loss 1.3764 dev_loss 0.5186 dev_top1 0.8490 dev_top5 0.9710 (411.0s + 18.2s)
+C_corruption_aware_s1: epoch 6/6 train_loss 1.3368 dev_loss 0.5170 dev_top1 0.8534 dev_top5 0.9718 (410.2s + 18.2s)
+C_corruption_aware_s1: finished; final.pt sha256 f83050d3dd81938f...

@@ -1,0 +1,54 @@
+# FULL controlled experiment (extension_methodology.md). Runs on a GPU (Colab T4); not on a laptop CPU.
+# Status: LR fixed by the pilot on 2026-11-30 (0.001; see documentation/extension_experiment_log.md). No full run yet.
+name: full_resnet50
+base_config: config.yaml                       # the original study's config (read, never edited)
+holdout_split: configs/extension/holdout_split.yaml
+
+data:
+  train_tar: train_subset.tar                  # inside <data_root> (P50_DATA_ROOT on Colab)
+  train_csv: data/train_subset/train_subset.csv
+  images_per_class: 55                         # 50 train + 5 dev, ImageNet TRAIN split only
+  dev_per_class: 5
+  split_seed: 0
+
+model:
+  arch: resnet50
+  weights: ResNet50_Weights.IMAGENET1K_V1      # same checkpoint as the original study (resnet50-0676ba61.pth)
+
+train:
+  epochs: 6
+  batch_size: 128
+  lr: 0.001                                    # chosen by the LR pilot (pre-declared rule), frozen
+  momentum: 0.9
+  weight_decay: 1.0e-4
+  num_workers: 2
+  amp: true                                    # used only on CUDA
+  patience: null                               # early stopping off: equal budgets for every group
+  max_steps_per_epoch: null
+  dev_max_batches: null
+
+groups:                                         # A (frozen pretrained) needs no training
+  B_standard:         {augment: standard}
+  C_corruption_aware: {augment: corruption, p: 0.5, severities: [1, 2, 3, 4, 5]}
+  D_augmix:           {augment: augmix, width: 3, depth: -1, severity: 1, alpha: 1.0, jsd_weight: 12.0,
+                       accum_steps: 2}         # 2026-12-03: 3 x 128 views ran out of T4 memory; 2 parts of 64, one step
+
+seeds: [0, 1, 2]                                # D: seed 0 only (priority 5)
+
+eval:
+  batch_size: 128
+  precision: fp16                              # same as the original rule A10
+  min_agreement_with_original: 0.999           # Group A re-evaluated must match the v1 predictions
+
+analysis:
+  bootstrap_samples: 2000
+  bootstrap_seed: 3                            # new seed: the original samples (seed 1) are not reused
+  alpha: 0.05
+  practical_effect_pts: 1.0
+  clean_noninferiority_margin_pts: 1.0
+  ece_bins: 15
+
+out:
+  experiments_dir: experiments
+  predictions_dir: predictions/extension
+  results_dir: results/extension/training

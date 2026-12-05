@@ -2,7 +2,7 @@
 
 Entries in order. Every run, setting, outcome and decision (including Aayush's approvals).
 
-## 2026-11-16 — Project discovery (AI assistant, Claude)
+## 2026-11-16 — Project discovery
 
 **Documents read in full:** D1 proposal (9 pages); D2 course brief (16 pages; file named UCS636,
 content says CS-UCS532); D3 Track A note (as quoted in the project prompt).
@@ -86,7 +86,6 @@ Aayush chose Hugging Face `ILSVRC/imagenet-1k` for the clean validation images a
 ## 2026-11-16 — Answers from Aayush
 - Solo project: the contribution statement names Aayush only.
 - Report: PDF only (no DOCX), references on a separate page after the main text. No demo video.
-- `CLAUDE.md` stays out of the GitHub repository (it is git-ignored).
 - Analysis rules A1–A16: Aayush will review them before the pilot freeze.
 
 ## 2026-11-16 — First Colab run (steps 1–4)

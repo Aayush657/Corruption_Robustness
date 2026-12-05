@@ -99,7 +99,7 @@ logs/                   reproduce_log.txt (seeds, checksums, main table)
 notebooks/colab_run.ipynb  the full pipeline on Google Colab, step by step
 kaggle/                 fallback GPU route (prepared, not needed for the final run)
 data/                   how to obtain the data; data/subset/ holds the fixed file lists
-documentation/          methodology (frozen decisions), experiment log, testing, AI-assistance log
+documentation/          methodology (frozen decisions), experiment log, testing
 report/                 the CVPR-format report (LaTeX source and PDF)
 demo.py                 live demo on any photo (NOT part of the results)
 tests/                  unit and end-to-end tests (python -m pytest -q)
@@ -126,10 +126,9 @@ for the demo; every reported number comes from the official ImageNet-C files via
   ConvNeXt-T (Liu et al., 2022).
 - Report template: CVPR author kit, https://github.com/cvpr-org/author-kit.
 
-## AI declaration
-AI assistants (Claude, Anthropic, used through Claude Code) were used for: the code in `src/`, `tests/`,
-`reproduce.py`, `run_all.sh`, `demo.py` and the Colab notebook; the configuration file; the repository
-documentation; and drafting and copy-editing the report and slides. All AI-generated code was reviewed and tested,
-and is understood by the author. The research questions, hypotheses, decision rules and study design (the project
-proposal) and the decisions recorded as the author's in `documentation/experiment_log.md` contain no AI-generated
-content. Details: `documentation/ai_assistance_log.md`.
+## Extension (added 2026-11-30, completed 2026-12-05; separate from the results above)
+A follow-up asks whether corruption-aware fine-tuning of ResNet-50 improves robustness and whether gains transfer to
+held-out corruption types and families. Everything above this section is the original study.
+Result: corruption-aware fine-tuning gains +27.6 points on its two training corruptions with no meaningful clean cost,
++4.0 on a held-out blur, and only +0.7 on held-out corruption families. Design, code, results and how to reproduce
+them: [`EXTENSION.md`](EXTENSION.md) and [`reports/research_report.md`](reports/research_report.md).

@@ -1,0 +1,39 @@
+294 train shards at revision 49e2ee26f3810fb5a7536bbf732a7b07389a47b5
+reading data/train-00000-of-00294.parquet
+reading data/train-00001-of-00294.parquet
+reading data/train-00002-of-00294.parquet
+reading data/train-00003-of-00294.parquet
+reading data/train-00004-of-00294.parquet
+reading data/train-00005-of-00294.parquet
+reading data/train-00006-of-00294.parquet
+reading data/train-00007-of-00294.parquet
+reading data/train-00008-of-00294.parquet
+reading data/train-00009-of-00294.parquet
+reading data/train-00010-of-00294.parquet
+reading data/train-00011-of-00294.parquet
+reading data/train-00012-of-00294.parquet
+reading data/train-00013-of-00294.parquet
+reading data/train-00014-of-00294.parquet
+reading data/train-00015-of-00294.parquet
+reading data/train-00016-of-00294.parquet
+reading data/train-00017-of-00294.parquet
+reading data/train-00018-of-00294.parquet
+reading data/train-00019-of-00294.parquet
+reading data/train-00020-of-00294.parquet
+reading data/train-00021-of-00294.parquet
+reading data/train-00022-of-00294.parquet
+reading data/train-00023-of-00294.parquet
+reading data/train-00024-of-00294.parquet
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/content/drive/MyDrive/Corruption_Robustness_Extension/src/extension/data.py", line 196, in <module>
+    main()
+    ~~~~^^
+  File "/content/drive/MyDrive/Corruption_Robustness_Extension/src/extension/data.py", line 189, in main
+    check_no_byte_duplicates(table, clean_source)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/Corruption_Robustness_Extension/src/extension/data.py", line 113, in check_no_byte_duplicates
+    assert not dup, f"{len(dup)} training images are byte-identical to evaluation images"
+           ^^^^^^^
+AssertionError: 4 training images are byte-identical to evaluation images

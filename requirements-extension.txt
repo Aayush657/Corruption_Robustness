@@ -1,0 +1,6 @@
+# Extension = the original requirements plus the dashboard and the Hugging Face client (training-data step).
+# Tested locally on 2026-11-30: Python 3.11.0, CPU (venv made with the versions below).
+-r requirements.txt
+streamlit==1.67.0        # dashboard/app.py only (bundles altair)
+huggingface_hub          # src/extension/data.py prepare (Colab); preinstalled on Colab
+markdown==3.10           # reports/build_pdf.py only (Markdown -> PDF via headless Edge/Chrome)

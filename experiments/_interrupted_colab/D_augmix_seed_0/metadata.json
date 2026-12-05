@@ -1,0 +1,27 @@
+{
+  "run_id": "D_augmix_s0",
+  "group": "D_augmix",
+  "seed": 0,
+  "config_hash": "a5fcf1e52735",
+  "status": "running",
+  "checkpoint_start": {
+    "arch": "resnet50",
+    "weights": "ResNet50_Weights.IMAGENET1K_V1",
+    "weight_file": "resnet50-0676ba61.pth"
+  },
+  "train_images": 50000,
+  "dev_images": 5000,
+  "train_csv_sha256": "b0837a331d80bc12b0d1d059842b4a8566b2ebdff0864188f6e592a4e157c0a0",
+  "environment": {
+    "git_commit": "adfe1585dfb835d77737225eeb9a5448291ff8d4",
+    "git_dirty": true,
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda": "13.0",
+    "device": "Tesla T4",
+    "cpu": "x86_64",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  },
+  "started": "2026-12-03 13:10:36"
+}

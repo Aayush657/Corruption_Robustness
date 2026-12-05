@@ -1,0 +1,8 @@
+D_augmix_s0: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+D_augmix_s0: epoch 1/6 train_loss 1.9502 dev_loss 0.5927 dev_top1 0.8334 dev_top5 0.9650 (845.2s + 13.3s)
+D_augmix_s0: epoch 2/6 train_loss 1.6993 dev_loss 0.5888 dev_top1 0.8346 dev_top5 0.9652 (827.5s + 11.2s)
+D_augmix_s0: epoch 3/6 train_loss 1.5773 dev_loss 0.5786 dev_top1 0.8426 dev_top5 0.9652 (835.7s + 11.3s)
+D_augmix_s0: epoch 4/6 train_loss 1.5126 dev_loss 0.5749 dev_top1 0.8416 dev_top5 0.9650 (854.5s + 11.1s)
+D_augmix_s0: epoch 5/6 train_loss 1.4747 dev_loss 0.5694 dev_top1 0.8410 dev_top5 0.9664 (819.1s + 10.9s)
+D_augmix_s0: epoch 6/6 train_loss 1.4562 dev_loss 0.5665 dev_top1 0.8432 dev_top5 0.9660 (812.7s + 11.1s)
+D_augmix_s0: finished; final.pt sha256 37572e19e8124297...

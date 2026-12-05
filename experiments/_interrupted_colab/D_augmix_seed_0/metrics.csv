@@ -1,0 +1,2 @@
+epoch,train_loss,dev_loss,dev_top1,dev_top5,lr_start,train_s,dev_s
+1,1.9505586397953523,0.5997470856666565,0.8338,0.9664,0.001,1397.1,19.7

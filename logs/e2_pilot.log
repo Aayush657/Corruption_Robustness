@@ -1,0 +1,14 @@
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+  0%|          | 0.00/97.8M [00:00<?, ?B/s]  9%|▊         | 8.50M/97.8M [00:00<00:01, 88.9MB/s] 24%|██▎       | 23.0M/97.8M [00:00<00:00, 125MB/s]  39%|███▊      | 37.9M/97.8M [00:00<00:00, 139MB/s] 53%|█████▎    | 52.2M/97.8M [00:00<00:00, 143MB/s] 68%|██████▊   | 66.4M/97.8M [00:00<00:00, 145MB/s] 83%|████████▎ | 80.8M/97.8M [00:00<00:00, 146MB/s] 97%|█████████▋| 94.9M/97.8M [00:00<00:00, 147MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 141MB/s]
+B_standard_s0_lr0.001: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+B_standard_s0_lr0.001: epoch 1/2 train_loss 0.9992 dev_loss 0.4992 dev_top1 0.8592 dev_top5 0.9742 (301.3s + 19.6s)
+B_standard_s0_lr0.001: epoch 2/2 train_loss 0.9301 dev_loss 0.4910 dev_top1 0.8580 dev_top5 0.9754 (292.1s + 19.8s)
+B_standard_s0_lr0.001: finished; final.pt sha256 0670571a4ea1219e...
+B_standard_s0_lr0.003: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.003
+B_standard_s0_lr0.003: epoch 1/2 train_loss 1.1291 dev_loss 0.5876 dev_top1 0.8360 dev_top5 0.9654 (278.0s + 17.9s)
+B_standard_s0_lr0.003: epoch 2/2 train_loss 0.9423 dev_loss 0.5439 dev_top1 0.8442 dev_top5 0.9698 (284.7s + 19.4s)
+B_standard_s0_lr0.003: finished; final.pt sha256 2fecd27ff0f012a5...
+B_standard_s0_lr0.01: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.01
+B_standard_s0_lr0.01: epoch 1/2 train_loss 1.7257 dev_loss 1.0651 dev_top1 0.7146 dev_top5 0.9168 (281.2s + 18.0s)
+B_standard_s0_lr0.01: epoch 2/2 train_loss 1.1457 dev_loss 0.7745 dev_top1 0.7894 dev_top5 0.9498 (283.2s + 19.4s)
+B_standard_s0_lr0.01: finished; final.pt sha256 0cc46b74403789dc...

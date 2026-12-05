@@ -1,0 +1,42 @@
+# Image data and archives (ImageNet terms forbid redistribution; ImageNet-C is ~50 GB)
+data/large/
+*.tar
+*.tar.partial
+*.JPEG
+*.jpg
+*.jpeg
+*.parquet
+
+# Model weights and training checkpoints (never committed)
+*.pth
+*.pt
+experiments/**/checkpoints/
+
+# Python / OS clutter
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Temporary files written while a prediction file is incomplete
+*.tmp
+
+# Secrets (Kaggle / Hugging Face tokens) must never be committed
+kaggle.json
+.env
+*.token
+
+# Local notes
+CLAUDE.md
+PROJECT_STATE.md
+
+# Synthetic pipeline pilot output (regenerate with python -m src.extension.synthetic_pilot)
+experiments/synthetic_pilot/
+
+# Rejected Group A predictions from the first evaluator run (top-k tie bug, see extension_experiment_log.md 2026-11-30);
+# kept locally for the record, not needed for any result
+logs/e3_attempt1_topk_ties/

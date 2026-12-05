@@ -1,0 +1,36 @@
+config_hash: ef22f6bc4cf2
+data:
+  dev_per_class: 5
+  images_per_class: 55
+  split_seed: 0
+  train_csv: data/train_subset/train_subset.csv
+  train_tar: train_subset.tar
+group:
+  C_corruption_aware:
+    augment: corruption
+    p: 0.5
+    severities:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+model:
+  arch: resnet50
+  weights: ResNet50_Weights.IMAGENET1K_V1
+run_id: C_corruption_aware_s1
+seed: 1
+seen_corruptions:
+- gaussian_noise
+- defocus_blur
+train:
+  amp: true
+  batch_size: 128
+  dev_max_batches: null
+  epochs: 6
+  lr: 0.001
+  max_steps_per_epoch: null
+  momentum: 0.9
+  num_workers: 2
+  patience: null
+  weight_decay: 0.0001

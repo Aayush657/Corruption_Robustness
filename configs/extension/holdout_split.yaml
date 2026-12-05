@@ -1,0 +1,4 @@
+# FROZEN 2026-11-30 before any training (documentation/generalization_protocol.md). Do not edit after results.
+seen: [gaussian_noise, defocus_blur]
+heldout_type: [motion_blur]                                   # same family (blur) as a seen corruption
+heldout_family: [brightness, contrast, jpeg_compression]      # no family member used in training

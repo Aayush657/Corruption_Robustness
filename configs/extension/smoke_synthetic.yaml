@@ -1,0 +1,38 @@
+# SMOKE TEST on synthetic random images (CPU, about a minute). Checks that the code runs end to end.
+# Its numbers mean NOTHING about robustness. Used by:  python -m src.extension.synthetic_pilot
+# Paths are filled in by synthetic_pilot.py (a temporary folder), so nothing lands in results/.
+name: smoke_synthetic
+base_config: config.yaml
+holdout_split: configs/extension/holdout_split.yaml
+data:
+  train_tar: train_subset.tar
+  train_csv: train_subset.csv
+  images_per_class: 6
+  dev_per_class: 2
+  split_seed: 0
+model:
+  arch: resnet18          # small random-init network: no weight download, fast on CPU
+  weights: null
+train:
+  epochs: 2
+  batch_size: 8
+  lr: 0.01
+  momentum: 0.9
+  weight_decay: 1.0e-4
+  num_workers: 0
+  amp: false
+  patience: null
+  max_steps_per_epoch: 2
+  dev_max_batches: 2
+groups:
+  B_standard:         {augment: standard}
+  C_corruption_aware: {augment: corruption, p: 0.5, severities: [1, 2, 3, 4, 5]}
+  D_augmix:           {augment: augmix, width: 3, depth: -1, severity: 1, alpha: 1.0, jsd_weight: 12.0}
+seeds: [0, 1]
+eval: {batch_size: 16, precision: fp32, min_agreement_with_original: 0.999}
+analysis: {bootstrap_samples: 200, bootstrap_seed: 3, alpha: 0.05, practical_effect_pts: 1.0,
+           clean_noninferiority_margin_pts: 1.0, ece_bins: 15}
+out:
+  experiments_dir: experiments
+  predictions_dir: predictions
+  results_dir: results

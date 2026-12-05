@@ -1,0 +1,38 @@
+# PILOT, not the final experiment: learning-rate choice for Group B (2 epochs, seed 0), on the DEV split only.
+# Run once per LR with:  python -m src.extension.train --config configs/extension/pilot_lr_resnet50.yaml \
+#                            --group B_standard --seed 0 --lr 0.001   (then 0.003, 0.01)
+# Rule (extension_methodology.md §9): pick the LR with the highest dev top-1 after 2 epochs; ties -> smaller LR.
+# The 10,000 evaluation images are NOT evaluated in the pilot.
+name: pilot_lr_resnet50
+base_config: config.yaml
+holdout_split: configs/extension/holdout_split.yaml
+data:
+  train_tar: train_subset.tar
+  train_csv: data/train_subset/train_subset.csv
+  images_per_class: 55
+  dev_per_class: 5
+  split_seed: 0
+model:
+  arch: resnet50
+  weights: ResNet50_Weights.IMAGENET1K_V1
+train:
+  epochs: 2
+  batch_size: 128
+  lr: 0.003
+  momentum: 0.9
+  weight_decay: 1.0e-4
+  num_workers: 2
+  amp: true
+  patience: null
+  max_steps_per_epoch: null
+  dev_max_batches: null
+groups:
+  B_standard: {augment: standard}
+seeds: [0]
+eval: {batch_size: 128, precision: fp16, min_agreement_with_original: 0.999}
+analysis: {bootstrap_samples: 2000, bootstrap_seed: 3, alpha: 0.05, practical_effect_pts: 1.0,
+           clean_noninferiority_margin_pts: 1.0, ece_bins: 15}
+out:
+  experiments_dir: experiments/pilot_lr
+  predictions_dir: predictions/extension_pilot     # never used: the pilot does not touch the evaluation images
+  results_dir: results/extension/pilot

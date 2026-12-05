@@ -1,0 +1,5 @@
+contrast,estimate,ci_lo,ci_hi,p,p_holm,significant
+C_corruption_aware-B_standard:clean,-0.3067,-0.67,0.0567,0.109,0.109,False
+C_corruption_aware-B_standard:seen,27.564,27.1825,27.9703,0.0,0.0,True
+C_corruption_aware-B_standard:heldout_type,4.0487,3.7947,4.3167,0.0,0.0,True
+C_corruption_aware-B_standard:heldout_family,0.6922,0.5124,0.8591,0.0,0.0,True

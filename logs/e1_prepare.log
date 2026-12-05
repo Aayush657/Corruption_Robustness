@@ -1,0 +1,32 @@
+294 train shards at revision 49e2ee26f3810fb5a7536bbf732a7b07389a47b5
+reading data/train-00000-of-00294.parquet
+reading data/train-00001-of-00294.parquet
+skipped n02087394_2007.JPEG: byte-identical to an evaluation image
+reading data/train-00002-of-00294.parquet
+skipped n02114367_1739.JPEG: byte-identical to an evaluation image
+reading data/train-00003-of-00294.parquet
+reading data/train-00004-of-00294.parquet
+reading data/train-00005-of-00294.parquet
+reading data/train-00006-of-00294.parquet
+reading data/train-00007-of-00294.parquet
+skipped n02791270_20435.JPEG: byte-identical to an evaluation image
+reading data/train-00008-of-00294.parquet
+reading data/train-00009-of-00294.parquet
+reading data/train-00010-of-00294.parquet
+skipped n03146219_25016.JPEG: byte-identical to an evaluation image
+reading data/train-00011-of-00294.parquet
+reading data/train-00012-of-00294.parquet
+reading data/train-00013-of-00294.parquet
+reading data/train-00014-of-00294.parquet
+reading data/train-00015-of-00294.parquet
+reading data/train-00016-of-00294.parquet
+reading data/train-00017-of-00294.parquet
+reading data/train-00018-of-00294.parquet
+reading data/train-00019-of-00294.parquet
+reading data/train-00020-of-00294.parquet
+reading data/train-00021-of-00294.parquet
+reading data/train-00022-of-00294.parquet
+reading data/train-00023-of-00294.parquet
+reading data/train-00024-of-00294.parquet
+no training image is byte-identical to an evaluation image
+leakage checks passed: 55000 training-split images (50000 train, 5000 dev)

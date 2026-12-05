@@ -1,0 +1,11 @@
+{
+  "run_id": "B_standard_s2",
+  "group": "B_standard",
+  "seed": 2,
+  "checkpoint": "experiments/resnet50/B_standard/seed_2/checkpoints/final.pt",
+  "checkpoint_sha256": "3ebd3e2264542cc7b2d5566f60bb608dd614f46bf6e739195e88d961e44321b2",
+  "config_hash": "590d32d858a7",
+  "schema_version": 2,
+  "precision": "fp16",
+  "device": "cuda"
+}

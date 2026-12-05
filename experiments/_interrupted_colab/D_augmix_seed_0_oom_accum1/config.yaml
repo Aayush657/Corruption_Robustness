@@ -1,0 +1,34 @@
+config_hash: 00eab08b194b
+data:
+  dev_per_class: 5
+  images_per_class: 55
+  split_seed: 0
+  train_csv: data/train_subset/train_subset.csv
+  train_tar: train_subset.tar
+group:
+  D_augmix:
+    alpha: 1.0
+    augment: augmix
+    depth: -1
+    jsd_weight: 12.0
+    severity: 1
+    width: 3
+model:
+  arch: resnet50
+  weights: ResNet50_Weights.IMAGENET1K_V1
+run_id: D_augmix_s0
+seed: 0
+seen_corruptions:
+- gaussian_noise
+- defocus_blur
+train:
+  amp: true
+  batch_size: 128
+  dev_max_batches: null
+  epochs: 6
+  lr: 0.001
+  max_steps_per_epoch: null
+  momentum: 0.9
+  num_workers: 2
+  patience: null
+  weight_decay: 0.0001

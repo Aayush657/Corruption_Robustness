@@ -1,0 +1,8 @@
+B_standard_s0: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+B_standard_s0: epoch 1/6 train_loss 1.0055 dev_loss 0.5201 dev_top1 0.8546 dev_top5 0.9704 (292.7s + 18.8s)
+B_standard_s0: epoch 2/6 train_loss 0.9526 dev_loss 0.5198 dev_top1 0.8516 dev_top5 0.9726 (288.2s + 18.5s)
+B_standard_s0: epoch 3/6 train_loss 0.8888 dev_loss 0.5096 dev_top1 0.8512 dev_top5 0.9718 (283.4s + 20.1s)
+B_standard_s0: epoch 4/6 train_loss 0.8573 dev_loss 0.5061 dev_top1 0.8560 dev_top5 0.9724 (283.8s + 18.1s)
+B_standard_s0: epoch 5/6 train_loss 0.8271 dev_loss 0.5004 dev_top1 0.8540 dev_top5 0.9730 (282.0s + 18.2s)
+B_standard_s0: epoch 6/6 train_loss 0.8184 dev_loss 0.5031 dev_top1 0.8530 dev_top5 0.9718 (283.0s + 18.2s)
+B_standard_s0: finished; final.pt sha256 50e47d3cc0337551...

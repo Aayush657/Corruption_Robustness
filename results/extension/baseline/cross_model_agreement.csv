@@ -1,0 +1,7 @@
+model_f,model_g,agreement_clean_pct,agreement_corrupted_pct,same_wrong_class_clean_pct,same_wrong_class_corrupted_pct
+resnet50,vit_b_16,79.45,50.02,8.94,8.71
+resnet50,swin_t,79.54,49.35,10.15,9.88
+resnet50,convnext_tiny,80.12,51.53,9.89,10.71
+vit_b_16,swin_t,82.89,63.15,9.91,12.64
+vit_b_16,convnext_tiny,83.98,63.7,9.73,12.05
+swin_t,convnext_tiny,84.76,64.11,11.46,14.73

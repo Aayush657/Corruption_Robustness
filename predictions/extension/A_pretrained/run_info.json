@@ -1,0 +1,9 @@
+{
+  "run_id": "A_pretrained",
+  "group": "A_pretrained",
+  "seed": -1,
+  "checkpoint": "resnet50-0676ba61.pth",
+  "schema_version": 2,
+  "precision": "fp16",
+  "device": "cuda"
+}

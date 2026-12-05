@@ -1,0 +1,82 @@
+{
+  "note": "Sensitivity analysis only. The original image-level results remain the reported results.",
+  "bootstrap_samples": 2000,
+  "image_seed": 1,
+  "stratified_seed": 3,
+  "H1": {
+    "image": "contradicted",
+    "stratified": "contradicted",
+    "reversals_image": [
+      [
+        "convnext_tiny",
+        "swin_t",
+        "gaussian_noise"
+      ],
+      [
+        "vit_b_16",
+        "convnext_tiny",
+        "contrast"
+      ],
+      [
+        "vit_b_16",
+        "swin_t",
+        "contrast"
+      ]
+    ],
+    "reversals_stratified": [
+      [
+        "convnext_tiny",
+        "swin_t",
+        "gaussian_noise"
+      ],
+      [
+        "vit_b_16",
+        "convnext_tiny",
+        "contrast"
+      ],
+      [
+        "vit_b_16",
+        "swin_t",
+        "contrast"
+      ]
+    ],
+    "median_ci_width_ratio": 0.9171857186162278
+  },
+  "H2": {
+    "image": {
+      "N_low": 2.0,
+      "N_high": 4.5,
+      "N_high_minus_N_low": 2.5,
+      "ci": [
+        2.0,
+        3.5
+      ],
+      "verdict": "supported"
+    },
+    "stratified": {
+      "N_low": 2.0,
+      "N_high": 4.5,
+      "N_high_minus_N_low": 2.5,
+      "ci": [
+        2.0,
+        3.5
+      ],
+      "verdict": "supported"
+    }
+  },
+  "H3": {
+    "image": "contradicted",
+    "stratified": "contradicted",
+    "significant_stratified": [
+      [
+        "swin_t",
+        "contrast"
+      ],
+      [
+        "convnext_tiny",
+        "contrast"
+      ]
+    ]
+  },
+  "all_verdicts_unchanged": true
+}

@@ -1,0 +1,41 @@
+{
+  "run_id": "C_corruption_aware_s1",
+  "group": "C_corruption_aware",
+  "seed": 1,
+  "config_hash": "ef22f6bc4cf2",
+  "status": "finished",
+  "checkpoint_start": {
+    "arch": "resnet50",
+    "weights": "ResNet50_Weights.IMAGENET1K_V1",
+    "weight_file": "resnet50-0676ba61.pth"
+  },
+  "train_images": 50000,
+  "dev_images": 5000,
+  "train_csv_sha256": "b0837a331d80bc12b0d1d059842b4a8566b2ebdff0864188f6e592a4e157c0a0",
+  "environment": {
+    "git_commit": "adfe1585dfb835d77737225eeb9a5448291ff8d4",
+    "git_dirty": "unknown",
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda": "13.0",
+    "device": "Tesla T4",
+    "cpu": "x86_64",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  },
+  "started": "2026-12-01 21:33:06",
+  "finished": "2026-12-02 11:40:23",
+  "epochs_completed": 6,
+  "train_seconds": 2459.6,
+  "final_checkpoint_sha256": "f83050d3dd81938f5694a5c44319076cd9bbc58c45bc8b308a553a0571fd9a0d",
+  "final_dev": {
+    "epoch": 6,
+    "train_loss": 1.336768242946038,
+    "dev_loss": 0.516997817993164,
+    "dev_top1": 0.8534,
+    "dev_top5": 0.9718,
+    "lr_start": 6.698729810778072e-05,
+    "train_s": 410.2,
+    "dev_s": 18.2
+  }
+}

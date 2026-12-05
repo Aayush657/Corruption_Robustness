@@ -1,0 +1,11 @@
+{
+  "run_id": "C_corruption_aware_s0",
+  "group": "C_corruption_aware",
+  "seed": 0,
+  "checkpoint": "experiments/resnet50/C_corruption_aware/seed_0/checkpoints/final.pt",
+  "checkpoint_sha256": "0fa0ad965d466b932a7743bfda691b49701704a63c05050f0bc57f0d448fb0c7",
+  "config_hash": "8c895cd2de0f",
+  "schema_version": 2,
+  "precision": "fp16",
+  "device": "cuda"
+}

@@ -1,0 +1,143 @@
+Mon Nov 30 04:56:08 PM UTC 2026
+3.5G	/content/drive/MyDrive/P50_data/conditions
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Mon Nov 30 04:56:08 PM UTC 2026
+31
+overlay         113G   11G  103G  10% /
+A_pretrained clean_0: 21s accuracy 0.7457
+A_pretrained gaussian_noise_1: 22s accuracy 0.6055
+A_pretrained gaussian_noise_2: 27s accuracy 0.4912
+A_pretrained gaussian_noise_3: 29s accuracy 0.3158
+A_pretrained gaussian_noise_4: 32s accuracy 0.1389
+A_pretrained gaussian_noise_5: 34s accuracy 0.0300
+A_pretrained defocus_blur_1: 19s accuracy 0.5903
+A_pretrained defocus_blur_2: 19s accuracy 0.5210
+A_pretrained defocus_blur_3: 19s accuracy 0.3766
+A_pretrained defocus_blur_4: 18s accuracy 0.2644
+A_pretrained defocus_blur_5: 19s accuracy 0.1837
+A_pretrained motion_blur_1: 19s accuracy 0.6518
+A_pretrained motion_blur_2: 18s accuracy 0.5448
+A_pretrained motion_blur_3: 19s accuracy 0.3790
+A_pretrained motion_blur_4: 18s accuracy 0.2162
+A_pretrained motion_blur_5: 18s accuracy 0.1482
+A_pretrained brightness_1: 20s accuracy 0.7437
+A_pretrained brightness_2: 19s accuracy 0.7292
+A_pretrained brightness_3: 20s accuracy 0.7028
+A_pretrained brightness_4: 19s accuracy 0.6578
+A_pretrained brightness_5: 20s accuracy 0.5985
+A_pretrained contrast_1: 19s accuracy 0.6495
+A_pretrained contrast_2: 18s accuracy 0.5839
+A_pretrained contrast_3: 19s accuracy 0.4627
+A_pretrained contrast_4: 18s accuracy 0.2083
+A_pretrained contrast_5: 17s accuracy 0.0513
+A_pretrained jpeg_compression_1: 19s accuracy 0.6645
+A_pretrained jpeg_compression_2: 18s accuracy 0.6263
+A_pretrained jpeg_compression_3: 18s accuracy 0.5990
+A_pretrained jpeg_compression_4: 18s accuracy 0.4865
+A_pretrained jpeg_compression_5: 18s accuracy 0.3298
+      agreement
+min         1.0
+mean        1.0
+Group A matches the original predictions (agreement >= threshold in every condition)
+Mon Nov 30 05:06:53 PM UTC 2026
+B_standard_s0: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+B_standard_s0: epoch 1/6 train_loss 1.0055 dev_loss 0.5201 dev_top1 0.8546 dev_top5 0.9704 (292.7s + 18.8s)
+B_standard_s0: epoch 2/6 train_loss 0.9526 dev_loss 0.5198 dev_top1 0.8516 dev_top5 0.9726 (288.2s + 18.5s)
+B_standard_s0: epoch 3/6 train_loss 0.8888 dev_loss 0.5096 dev_top1 0.8512 dev_top5 0.9718 (283.4s + 20.1s)
+B_standard_s0: epoch 4/6 train_loss 0.8573 dev_loss 0.5061 dev_top1 0.8560 dev_top5 0.9724 (283.8s + 18.1s)
+B_standard_s0: epoch 5/6 train_loss 0.8271 dev_loss 0.5004 dev_top1 0.8540 dev_top5 0.9730 (282.0s + 18.2s)
+B_standard_s0: epoch 6/6 train_loss 0.8184 dev_loss 0.5031 dev_top1 0.8530 dev_top5 0.9718 (283.0s + 18.2s)
+B_standard_s0: finished; final.pt sha256 50e47d3cc0337551...
+B_standard_s0 clean_0: 24s accuracy 0.7461
+B_standard_s0 gaussian_noise_1: 24s accuracy 0.4955
+B_standard_s0 gaussian_noise_2: 27s accuracy 0.3431
+B_standard_s0 gaussian_noise_3: 26s accuracy 0.1306
+B_standard_s0 gaussian_noise_4: 31s accuracy 0.0197
+B_standard_s0 gaussian_noise_5: 32s accuracy 0.0027
+B_standard_s0 defocus_blur_1: 19s accuracy 0.6370
+B_standard_s0 defocus_blur_2: 20s accuracy 0.5594
+B_standard_s0 defocus_blur_3: 18s accuracy 0.4031
+B_standard_s0 defocus_blur_4: 19s accuracy 0.2848
+B_standard_s0 defocus_blur_5: 18s accuracy 0.1941
+B_standard_s0 motion_blur_1: 19s accuracy 0.6666
+B_standard_s0 motion_blur_2: 20s accuracy 0.5545
+B_standard_s0 motion_blur_3: 19s accuracy 0.3801
+B_standard_s0 motion_blur_4: 19s accuracy 0.2235
+B_standard_s0 motion_blur_5: 20s accuracy 0.1537
+B_standard_s0 brightness_1: 20s accuracy 0.7412
+B_standard_s0 brightness_2: 21s accuracy 0.7192
+B_standard_s0 brightness_3: 20s accuracy 0.6900
+B_standard_s0 brightness_4: 21s accuracy 0.6346
+B_standard_s0 brightness_5: 19s accuracy 0.5584
+B_standard_s0 contrast_1: 20s accuracy 0.6643
+B_standard_s0 contrast_2: 18s accuracy 0.6079
+B_standard_s0 contrast_3: 18s accuracy 0.4954
+B_standard_s0 contrast_4: 19s accuracy 0.2464
+B_standard_s0 contrast_5: 18s accuracy 0.0694
+B_standard_s0 jpeg_compression_1: 18s accuracy 0.6769
+B_standard_s0 jpeg_compression_2: 19s accuracy 0.6320
+B_standard_s0 jpeg_compression_3: 18s accuracy 0.5819
+B_standard_s0 jpeg_compression_4: 18s accuracy 0.4139
+B_standard_s0 jpeg_compression_5: 18s accuracy 0.2116
+Mon Nov 30 05:48:43 PM UTC 2026
+C_corruption_aware_s0: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+C_corruption_aware_s0: epoch 1/6 train_loss 1.7634 dev_loss 0.5709 dev_top1 0.8370 dev_top5 0.9668 (417.7s + 19.8s)
+=== resume after Colab disconnect (new runtime) ===
+Tue Dec  1 07:47:46 PM UTC 2026
+3.5G	/content/drive/MyDrive/P50_data/conditions
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Tue Dec  1 07:50:09 PM UTC 2026
+31
+overlay         113G   11G  103G  10% /
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+  0%|          | 0.00/97.8M [00:00<?, ?B/s] 14%|█▍        | 13.5M/97.8M [00:00<00:00, 141MB/s] 32%|███▏      | 31.8M/97.8M [00:00<00:00, 170MB/s] 49%|████▉     | 48.0M/97.8M [00:00<00:00, 169MB/s] 68%|██████▊   | 66.1M/97.8M [00:00<00:00, 177MB/s] 85%|████████▍ | 83.0M/97.8M [00:00<00:00, 171MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 167MB/s]
+      agreement
+min         1.0
+mean        1.0
+Group A matches the original predictions (agreement >= threshold in every condition)
+Tue Dec  1 07:50:35 PM UTC 2026
+B_standard_s0: already finished, not overwritten
+Tue Dec  1 07:51:02 PM UTC 2026
+C_corruption_aware_s0: resumed after epoch 1
+C_corruption_aware_s0: device cuda, amp True, 50000 train / 5000 dev images, 390 steps per epoch, lr 0.001
+C_corruption_aware_s0: epoch 2/6 train_loss 1.5821 dev_loss 0.5442 dev_top1 0.8492 dev_top5 0.9674 (501.2s + 23.3s)
+C_corruption_aware_s0: epoch 3/6 train_loss 1.4767 dev_loss 0.5397 dev_top1 0.8528 dev_top5 0.9692 (479.2s + 23.1s)
+C_corruption_aware_s0: epoch 4/6 train_loss 1.4119 dev_loss 0.5285 dev_top1 0.8532 dev_top5 0.9700 (492.7s + 22.7s)
+C_corruption_aware_s0: epoch 5/6 train_loss 1.3647 dev_loss 0.5236 dev_top1 0.8524 dev_top5 0.9710 (496.4s + 22.3s)
+C_corruption_aware_s0: epoch 6/6 train_loss 1.3443 dev_loss 0.5222 dev_top1 0.8550 dev_top5 0.9700 (496.7s + 21.4s)
+C_corruption_aware_s0: finished; final.pt sha256 0fa0ad965d466b93...
+C_corruption_aware_s0 clean_0: 22s accuracy 0.7443
+C_corruption_aware_s0 gaussian_noise_1: 28s accuracy 0.6958
+C_corruption_aware_s0 gaussian_noise_2: 32s accuracy 0.6687
+C_corruption_aware_s0 gaussian_noise_3: 34s accuracy 0.6224
+C_corruption_aware_s0 gaussian_noise_4: 34s accuracy 0.5549
+C_corruption_aware_s0 gaussian_noise_5: 36s accuracy 0.4569
+C_corruption_aware_s0 defocus_blur_1: 19s accuracy 0.6808
+C_corruption_aware_s0 defocus_blur_2: 19s accuracy 0.6414
+C_corruption_aware_s0 defocus_blur_3: 20s accuracy 0.5794
+C_corruption_aware_s0 defocus_blur_4: 18s accuracy 0.5172
+C_corruption_aware_s0 defocus_blur_5: 19s accuracy 0.4294
+C_corruption_aware_s0 motion_blur_1: 20s accuracy 0.6783
+C_corruption_aware_s0 motion_blur_2: 19s accuracy 0.5951
+C_corruption_aware_s0 motion_blur_3: 20s accuracy 0.4459
+C_corruption_aware_s0 motion_blur_4: 19s accuracy 0.2760
+C_corruption_aware_s0 motion_blur_5: 19s accuracy 0.1911
+C_corruption_aware_s0 brightness_1: 21s accuracy 0.7367
+C_corruption_aware_s0 brightness_2: 21s accuracy 0.7142
+C_corruption_aware_s0 brightness_3: 21s accuracy 0.6842
+C_corruption_aware_s0 brightness_4: 20s accuracy 0.6319
+C_corruption_aware_s0 brightness_5: 21s accuracy 0.5639
+C_corruption_aware_s0 contrast_1: 19s accuracy 0.6555
+C_corruption_aware_s0 contrast_2: 20s accuracy 0.5885
+C_corruption_aware_s0 contrast_3: 19s accuracy 0.4675
+C_corruption_aware_s0 contrast_4: 18s accuracy 0.2091
+C_corruption_aware_s0 contrast_5: 19s accuracy 0.0553
+C_corruption_aware_s0 jpeg_compression_1: 19s accuracy 0.6912
+C_corruption_aware_s0 jpeg_compression_2: 19s accuracy 0.6543
+C_corruption_aware_s0 jpeg_compression_3: 20s accuracy 0.6283
+C_corruption_aware_s0 jpeg_compression_4: 18s accuracy 0.5119
+C_corruption_aware_s0 jpeg_compression_5: 18s accuracy 0.3234
+Tue Dec  1 08:46:25 PM UTC 2026
+ALL_DONE

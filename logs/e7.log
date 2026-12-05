@@ -1,0 +1,65 @@
+Sat Dec  5 09:23:52 AM UTC 2026
+{
+  "label": "confirmatory",
+  "seeds": {
+    "A_pretrained": 1,
+    "B_standard": 3,
+    "C_corruption_aware": 3,
+    "D_augmix": 1
+  },
+  "E1_seen": {
+    "verdict": "supported",
+    "practically_meaningful": true,
+    "estimate_pts": 27.564,
+    "ci_pts": [
+      27.11752481758595,
+      27.996031120419502
+    ],
+    "p_holm": 0.0
+  },
+  "E2_clean": {
+    "verdict": "no meaningful clean cost",
+    "estimate_pts": -0.3066666666666662,
+    "ci_pts": [
+      -0.6734189391136168,
+      0.06333008408546448
+    ],
+    "p_holm": 0.119,
+    "margin_pts": 1.0
+  },
+  "E3_heldout_type": {
+    "verdict": "supported",
+    "practically_meaningful": true,
+    "estimate_pts": 4.048666666666673,
+    "ci_pts": [
+      3.7559653818607335,
+      4.3513523042202
+    ],
+    "p_holm": 0.0
+  },
+  "E4_heldout_family": {
+    "verdict": "supported",
+    "practically_meaningful": false,
+    "estimate_pts": 0.6922222222222274,
+    "ci_pts": [
+      0.5039434134960176,
+      0.8782261610031128
+    ],
+    "p_holm": 0.0
+  },
+  "E5_seen_slope": {
+    "verdict": "supported",
+    "estimate_pts": 6.434500000000002,
+    "ci_pts": [
+      6.193474975763821,
+      6.664870654814877
+    ],
+    "p_holm": 0.0
+  }
+}
+figures -> /content/drive/MyDrive/Corruption_Robustness_Extension/results/extension/training/graphs
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+  0%|          | 0.00/97.8M [00:00<?, ?B/s]  8%|▊         | 8.12M/97.8M [00:00<00:01, 84.9MB/s] 24%|██▎       | 23.0M/97.8M [00:00<00:00, 126MB/s]  38%|███▊      | 36.8M/97.8M [00:00<00:00, 134MB/s] 52%|█████▏    | 50.6M/97.8M [00:00<00:00, 138MB/s] 66%|██████▋   | 64.9M/97.8M [00:00<00:00, 142MB/s] 80%|████████  | 78.5M/97.8M [00:00<00:00, 142MB/s] 95%|█████████▍| 92.8M/97.8M [00:00<00:00, 144MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 137MB/s]
+figure -> /content/drive/MyDrive/Corruption_Robustness_Extension/results/extension/training/graphs/failure_examples_gradcam.png
+Sat Dec  5 09:26:37 AM UTC 2026
+ALL_DONE
